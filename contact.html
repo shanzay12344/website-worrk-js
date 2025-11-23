@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact S&S Clothing</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+        color: #333;
+        padding: 40px 20px;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    #contact {
+        background: #fff;
+        padding: 30px 40px;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    #contact h2 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+        color: #222;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        max-width: 600px;
+        margin: 0 auto 30px auto;
+    }
+
+    input, textarea {
+        padding: 12px 15px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 1rem;
+        width: 100%;
+        resize: vertical;
+    }
+
+    button {
+        padding: 12px 20px;
+        border: none;
+        border-radius: 6px;
+        background: #333;
+        color: #fff;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background 0.3s ease;
+    }
+
+    button:hover {
+        background: #555;
+    }
+
+    .contact-info p {
+        margin: 5px 0;
+        font-weight: 500;
+        color: #555;
+    }
+
+    @media (max-width: 600px) {
+        #contact {
+            padding: 20px;
+        }
+        form {
+            gap: 10px;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+    <div class="contact-info">
+        <p>Email: info@sandclothing.com</p>
+        <p>Phone: +1 (123) 456-7890</p>
+        <p>Address: 123 Fashion St, Style City</p>
+    </div>
+</section>
+ <footer>
+        <p>&copy; 2025 S&S Clothing. All rights reserved.</p>
+        <div class="social-links">
+            <a href="Facebook">Facebook</a>
+            <a href="Instagram">Instagram</a>
+            <a href="Twitter">Twitter</a>
+        </div>
+    </footer>
+<script>
+    const form = document.getElementById('contact-form');
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault(); // prevent default form submission
+
+        // Collect values
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const message = document.getElementById('message').value.trim();
+
+        // Simple validation
+        if(name === "" || email === "" || message === "") {
+            alert("Please fill out all fields.");
+            return;
+        }
+
+        // Here you can send the data to server using fetch/AJAX if needed
+        alert(`Thank you ${name}! Your message has been sent.`);
+
+        // Reset form
+        form.reset();
+    });
+</script>
+
+</body>
+</html>
+
+
+   

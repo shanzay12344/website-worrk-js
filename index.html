@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S&S Clothing - Unique Fashion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">S&S Clothing</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="cart-icon" id="cart-icon">🛒 <span id="cart-count">0</span></div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to S&S Clothing</h1>
+            <p>Discover unique, sustainable fashion that blends style and comfort.</p>
+            <button onclick="scrollToSection('products')">Shop Now</button>
+        </div>
+        <div class="slideshow">
+            <img src="image/3 shirt.jpeg" alt="Fashion 1" class="slide active">
+            <img src="image/3.jpeg" alt="Fashion 2" class="slide">
+            <img src="image/3hat.jpeg" alt="Fashion 3" class="slide">
+             <img src="image/3 jacket.jpeg" alt="Fashion 4" class="slide">
+              <img src="image/3 jeans.jpeg" alt="Fashion 5" class="slide">
+               <img src="image/bag 3.jpeg" alt="Fashion 6" class="slide">
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About S&S Clothing</h2>
+        <p>S&S Clothing is a boutique brand founded in 2020, inspired by streetwear and high fashion. We focus on
+            eco-friendly materials and inclusive sizing. Our mission: Make fashion accessible and fun for everyone.</p>
+        <div class="stats">
+            <div>500+ Happy Customers</div>
+            <div>100% Sustainable Fabrics</div>
+            <div>Global Shipping</div>
+        </div>
+    </section>
+
+    <section id="products">
+        <h2>Our Products</h2>
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="mens">Men's</button>
+            <button class="filter-btn" data-filter="womens">Women's</button>
+            <button class="filter-btn" data-filter="accessories">Accessories</button>
+        </div>
+        <div class="product-grid">
+            <div class="product mens" data-category="mens">
+                <img src="image/olive.jpeg" alt="Men's T-Shirt">
+                <h3>Men's Classic T-Shirt</h3>
+                <p>$25</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product womens" data-category="womens">
+                <img src="image/summer.webp" alt="Women's Dress">
+                <h3>Women's Summer Dress</h3>
+                <p>$45</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product accessories" data-category="accessories">
+                <img src="image/hat.jpeg" alt="Hat"style="length: 45px;">
+                <h3>Stylish Hat</h3>
+                <p>$15</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <!-- Add more products as needed for length -->
+            <div class="product mens" data-category="mens">
+                <img src="image/dynam.jpeg" alt="Men's Jacket">
+                <h3>Men's Denim Jacket</h3>
+                <p>$60</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product womens" data-category="womens">
+                <img src="image/women jeans.jpeg" alt="Women's Jeans">
+                <h3>Women's Skinny Jeans</h3>
+                <p>$40</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+            <div class="product accessories" data-category="accessories">
+                <img src="image/bags.jpeg" alt="Bag">
+                <h3>Leather Bag</h3>
+                <p>$50</p>
+                <button class="add-to-cart">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="carousel">
+            <img src="image/olive 2.jpeg" alt="Look 1" class="carousel-img active">
+            <img src="image/sme.jpeg" alt="Look 2" class="carousel-img">
+            <img src="image/hat 2.jpeg" alt="Look 3" class="carousel-img">
+            <img src="image/dyname jeans.jpeg" alt="Look 4" class="carousel-img">
+            <img src="image/jeans 2.jpeg" alt="Look 5" class="carousel-img">
+            <img src="image/bag 2.jpeg" alt="Look 6" class="carousel-img">
+
+
+
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form id="contact-form">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+        <div class="contact-info">
+            <p>Email: info@sandclothing.com</p>
+            <p>Phone: +1 (123) 456-7890</p>
+            <p>Address: 123 Fashion St, Style City</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 S&S Clothing. All rights reserved.</p>
+        <div class="social-links">
+            <a href="Facebook">Facebook</a>
+            <a href="Instagram">Instagram</a>
+            <a href="Twitter">Twitter</a>
+        </div>
+<div class="social-icons">
+
+    <a href="https://instagram.com" target="_blank" class="instagram">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="https://facebook.com" target="_blank" class="facebook">
+        <i class="fa-brands fa-facebook"></i>
+    </a>
+
+    <a href="https://twitter.com" target="_blank" class="twitter">
+        <i class="fa-brands fa-x-twitter"></i>
+    </a>
+
+</div>
+
+
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

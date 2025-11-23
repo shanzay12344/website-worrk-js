@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gallery</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f9f9f9;
+            text-align: center;
+        }
+
+        #gallery h2 {
+            margin-bottom: 20px;
+        }
+
+        .carousel {
+            position: relative;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .carousel-img {
+            width: 100%;
+            display: none;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .carousel-img.active {
+            display: block;
+        }
+
+        .prev,
+        .next {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            font-size: 24px;
+            border-radius: 50%;
+            user-select: none;
+        }
+
+        .prev {
+            left: 10px;
+        }
+
+        .next {
+            right: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="carousel">
+            <img src="image/olive 2.jpeg" alt="Look 1" class="carousel-img active">
+            <img src="image/sme.jpeg" alt="Look 2" class="carousel-img">
+            <img src="image/hat 2.jpeg" alt="Look 3" class="carousel-img">
+            <img src="image/dyname jeans.jpeg" alt="Look 4" class="carousel-img">
+            <img src="image/jeans 2.jpeg" alt="Look 5" class="carousel-img">
+            <img src="image/bag 2.jpeg" alt="Look 6" class="carousel-img">
+
+
+            <button class="prev" aria-label="Previous Image">❮</button>
+            <button class="next" aria-label="Next Image">❯</button>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2025 S&S Clothing. All rights reserved.</p>
+        <div class="social-links">
+            <a href="Facebook">Facebook</a>
+            <a href="Instagram">Instagram</a>
+            <a href="Twitter">Twitter</a>
+        </div>
+    </footer>
+    <script>
+        const images = document.querySelectorAll('.carousel-img');
+        const prevBtn = document.querySelector('.prev');
+        const nextBtn = document.querySelector('.next');
+
+        let currentIndex = 0;
+
+        function showImage(index) {
+            images.forEach((img, i) => {
+                img.classList.toggle('active', i === index);
+            });
+        }
+
+        prevBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex === 0) ? images.length - 1 : currentIndex - 1;
+            showImage(currentIndex);
+        });
+
+        nextBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex === images.length - 1) ? 0 : currentIndex + 1;
+            showImage(currentIndex);
+        });
+
+    </script>
+</body>
+
+</html>
